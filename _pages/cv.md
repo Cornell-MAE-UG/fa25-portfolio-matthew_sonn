@@ -63,6 +63,3 @@ group settings, and effective scientific communication. Directly applied these s
 
 ---
 
-#### Extracurricular Activities
-- Member of the Delta Chi Fraternity
-
