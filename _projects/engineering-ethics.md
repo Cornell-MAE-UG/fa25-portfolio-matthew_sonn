@@ -1,4 +1,3 @@
-
 ---
 layout: default
 title: "Engineering Ethics: Boeing 737 MAX"
