@@ -32,6 +32,9 @@ Our team compared several airfoil geometries and selected the SG6043 airfoil, wh
 ## Experimental Testing & Results
 
 We tested our manufactured blades in a wind tunnel at three wind speeds, incrementally increasing the load using a magnetic particle brake until the rotor stalled. Measurements of torque, rotational speed, and wind velocity were used to generate power curves and evaluate aerodynamic efficiency. The highest recorded shaft power was 1.59 W at 2,171 RPM, and the blades satisfied all structural and geometric constraints without damage. Although our maximum measured power coefficient of 0.111 fell below our target of 0.30, we identified differences between the design and experimental Reynolds numbers as a potential contributor, informing recommendations for future design iterations.
+<img src="{{ '/assets/images/blade_power_curves.png' | relative_url }}" alt="Experimental power curves at three wind speeds" style="width: 100%;" />
+
+<p><em>Figure 3: Experimental shaft power as a function of rotational speed at three wind speeds.</em></p>
 
 ## My Contribution
 
